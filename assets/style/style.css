@@ -1,0 +1,316 @@
+@font-face {
+    font-family: "Quella";
+    src: url("../fonts/Quella.otf") format("opentype");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+body{
+    width: 1440px;
+    height: 4016px;
+    color: #1E1E1E80;
+}
+
+
+    header{
+        cursor: pointer;
+        h2{
+            position: absolute;
+            width: 142px;
+            height: 39px;
+            top: 44px;
+            left: 196px;
+            font-family: "Quella";
+            font-weight: 400;
+            font-style: normal;
+            font-size: 24px;
+            line-height: 100%;
+            letter-spacing: 0%;
+            color:#1E1E1E;
+        }
+        .nav{
+            position: absolute;
+            display: flex;
+            width: 315px;
+            height: 27px;
+            top: 48px;
+            left: 450px;
+            gap: 48px;
+            
+
+            li{
+                width: 84px;
+                height: 27px;
+                font-family: "Poppins";
+                font-weight: 500;
+                font-style: Medium;
+                font-size: 18px;
+                line-height: 100%;
+                letter-spacing: 0%;
+
+                strong{
+                    color: #1E1E1E;
+                }
+            }
+        }
+        .icons{
+            position: absolute;
+            width: 216px;
+            height: 24px;
+            top: 48px;
+            left: 1428px;
+            }
+    }
+
+.main{
+    position: absolute;
+    background: #C1DCDC;
+    width: 1248px;
+    height: 512px;
+    top: 123px;
+    left: 196px;
+    border-radius: 24px;
+    .left-div{
+        position: absolute;
+        width: 512px;
+        height: 339px;
+        top: 48px;
+        left: 48px;
+        gap: 48px;
+        h1{
+            width: 512px;
+            height: 128px;
+            font-family: "Poppins";
+            font-weight: 800;
+            font-style: bold;
+            font-size: 64px;
+            line-height: 64px;
+            letter-spacing: 0%;
+            color: #000000;
+
+
+
+
+        }
+        .txt{
+            display: flex;
+            margin-top: 20px;
+            gap: 48px;
+                .species{
+                    width: 122px;
+                    height: 75px;
+                    
+                strong{
+                    width: 64px;
+                    height: 48px;
+                    font-family: "Poppins";
+                    font-weight: 500;
+                    font-style: Medium;
+                    font-size: 32px;
+                    line-height: 100%;
+                    letter-spacing: 0%;
+                    color: #1E1E1E;
+
+
+                }
+                span{
+                    display: block;
+
+                }
+
+
+                    }
+                    .middle{
+                        width: 64px;
+                        height: 0px;
+                        border: 1px solid #1E1E1E;
+                        rotate: -90deg;
+                        margin-top : 23px;
+                        
+
+
+            }
+            .customers{
+                width: 100px;
+                height: 75px;
+                
+                span{
+                    width: 76px;
+                    height: 48px;
+                    font-family: "Poppins";
+                    font-weight: 500;
+                    font-style: Medium;
+                    font-size: 32px;
+                    line-height: 100%;
+                    letter-spacing: 0%;
+                    color: #1E1E1E;
+
+
+
+                }
+
+
+            }
+        }
+    input{
+        width: 449px;
+        height: 64px;
+        border-radius: 12px;
+        background: #FFFFFF;
+        border: 1px solid  #FFFFFF;
+        top: 18px;
+        left: 18px;
+        font-family: "Poppins";
+        font-weight: 500;
+        font-style: Medium;
+        font-size: 18px;
+        line-height: 100%;
+        letter-spacing: 0%;
+
+        
+
+;
+
+
+
+    }
+    .square{
+        position: absolute;
+        width: 48px;
+        height: 48px;
+        top: 234px;
+        left: 393px;
+        border-radius: 12px;
+        background: #C1DCDC;
+        
+        
+        img{
+            width: 20px;
+            height: 20px;
+            padding: 13px;
+        
+
+            
+        }
+    }
+
+
+
+    }
+    .right-div{
+        .bubble{
+            position: absolute;
+            width: 450px;
+            height: 400px;
+            top: 113px;
+            left: 726px;
+        }
+        .plant{
+            position: absolute;
+            width: 411px;
+            height: 513px;
+            left: 781px;
+
+
+        }
+        .arrow1{
+            position: absolute;
+            top: 269px;
+            left: 522px;
+
+
+        }
+        .arrow2{
+            position: absolute;
+            top: 13px;
+            left: 1150px;
+            border-width: 5px;
+
+
+        }
+
+    }
+
+
+}
+
+.best-selling{
+    display: flex;
+    .info{
+        position: absolute;
+        width: 256px;
+        height: 264px;
+        top: 732px;
+        left: 196px;
+
+        h3{
+            width: 256px;
+            height: 96px;
+            font-family: "Poppins";
+            font-weight: 700;
+            font-style: Bold;
+            font-size: 32px;
+            line-height: 100%;
+            letter-spacing: 0%;
+            color: #1E1E1E;
+
+
+
+        }
+        p{
+            width: 196px;
+            height: 81px;
+            font-family: "Poppins";
+            font-weight: 500;
+            font-style: Medium;
+            font-size: 18px;
+            line-height: 100%;
+            letter-spacing: 0%;
+
+
+        }
+        .btn1{
+            width: 168px;
+            height: 51px;
+            border-radius: 8px;
+            padding-top: 12px;
+            padding-right: 24px;
+            padding-bottom: 12px;
+            padding-left: 24px;
+            background: #C1DCDC;
+            border: 1px solid #C1DCDC;
+            align-items: center;
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            font-family: "Poppins";
+            font-weight: 500;
+            font-style: Medium;
+            font-size: 18px;
+            line-height: 100%;
+            letter-spacing: 0%;
+            cursor: pointer;
+
+        }
+    }
+    .plant-img{
+        .div1{
+            position: absolute;
+            width: 299px;
+            height: 436px;
+            top: 731px;
+            left: 1046px;
+            gap: 12px;
+
+
+        }
+        .div2{
+
+        }
+        .div3{
+
+        }
+
+    }
+}
