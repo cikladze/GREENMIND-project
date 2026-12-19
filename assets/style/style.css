@@ -186,6 +186,7 @@ body{
         left: 393px;
         border-radius: 12px;
         background: #C1DCDC;
+        cursor: pointer;
         
         
         img{
@@ -250,6 +251,7 @@ body{
         height: 264px;
         top: 1px;
         left: 0;
+        
 
         h3{
             width: 256px;
@@ -297,7 +299,7 @@ body{
             font-size: 18px;
             line-height: 100%;
             letter-spacing: 0%;
-            cursor: pointer;
+            
 
         }
     }
@@ -807,6 +809,7 @@ footer{
         top: 78px;
         left: 156px;
         gap: 24px;
+        cursor: pointer;
 
         h4{
             width: 107px;
@@ -847,6 +850,7 @@ footer{
         top: 48px;
         left: 1292px;
         gap: 48px;
+        cursor: pointer;
 
         .li-main{
             width: 111px;
